@@ -1,12 +1,12 @@
 {
-    "version": "1.2.1",
+    "version": "1.3.0",
     "description": "CLI tool to investigate Windows handle consumption by process",
     "homepage": "https://github.com/aviscaerulea/winhandles",
     "license": "Freeware",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/aviscaerulea/winhandles/releases/download/v1.2.1/winhandles-v1.2.1-x64.zip",
-            "hash": "eae6042f17b2d37b2ec343682f3c0703acbeadfbd7d0947eb5ea7f08a751a958"
+            "url": "https://github.com/aviscaerulea/winhandles/releases/download/v1.3.0/winhandles-v1.3.0-x64.zip",
+            "hash": "36e036fa36f59b985826c3f4602d31a23ec2f53a4fefcf2aa3420543ca1bb2f1"
         }
     },
     "bin": "winhandles.exe",
