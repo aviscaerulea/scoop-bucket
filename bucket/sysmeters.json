@@ -1,12 +1,12 @@
 {
-    "version": "1.30.5",
+    "version": "1.30.6",
     "description": "Real-time system resource monitoring HUD for Windows 11 (CPU, GPU, memory, disk I/O, network)",
     "homepage": "https://github.com/aviscaerulea/sysmeters",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/aviscaerulea/sysmeters/releases/download/v1.30.5/sysmeters-v1.30.5-x64.zip",
-            "hash": "2350b80a19a515fa46acc5fdb84fb1e386adc2f957dc78caba6e7fc0badf6296"
+            "url": "https://github.com/aviscaerulea/sysmeters/releases/download/v1.30.6/sysmeters-v1.30.6-x64.zip",
+            "hash": "c5a9f8cd20240c7b0b47e9b2595be32f40cd665786427eeaf4ae37d5c63a99fb"
         }
     },
     "bin": "sysmeters.exe",
