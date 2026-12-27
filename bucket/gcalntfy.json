@@ -1,12 +1,12 @@
 {
-    "version": "2.17.1",
+    "version": "2.17.2",
     "description": "Calendar event notifier daemon with Windows Toast notifications",
     "homepage": "https://github.com/aviscaerulea/gcalntfy",
     "license": "Freeware",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/aviscaerulea/gcalntfy/releases/download/v2.17.1/gcalntfy-2.17.1-x64.zip",
-            "hash": "acb81f6e669be73e4a0ef27da111043282d90a296d65752ff85952c902d7cdd0"
+            "url": "https://github.com/aviscaerulea/gcalntfy/releases/download/v2.17.2/gcalntfy-2.17.2-x64.zip",
+            "hash": "d50cf11f73a77c9461bba4610bdbacb18b5f2d000b1f0329982cfbf91a756ad5"
         }
     },
     "bin": "gcalntfy.exe",
