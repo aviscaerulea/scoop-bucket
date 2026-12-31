@@ -10,6 +10,7 @@ Scoop の標準 bucket が扱っていないアプリケーションを配布す
 
 | App | Description |
 |-----|-------------|
+| [**alcedo**](https://github.com/aviscaerulea/alcedo) | Resident file search tool with a hotkey search bar, incremental search and a CLI |
 | [**avply**](https://github.com/aviscaerulea/avply) | Windows video preview, trimming and AV1 conversion tool |
 | [busybox-nt](https://github.com/aviscaerulea/busybox-nt) | BusyBox for Windows with UTF-8 support and performance optimizations (fork by @aviscaerulea) |
 | [**gcalntfy**](https://github.com/aviscaerulea/gcalntfy) | Calendar event notifier daemon with Windows Toast notifications |
