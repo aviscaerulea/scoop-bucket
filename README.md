@@ -24,6 +24,7 @@ Scoop の標準 bucket が扱っていないアプリケーションを配布す
 | [Reduce Memory](https://www.sordum.org/9197/) | Reduce working set memory of processes to free up RAM |
 | [redntfy](https://github.com/aviscaerulea/redntfy) | Redmine ticket update notifier daemon with Windows Toast notifications |
 | [**sysmeters**](https://github.com/aviscaerulea/sysmeters) | Real-time system resource monitoring HUD for Windows 11 (CPU, GPU, memory, disk I/O, network) |
+| [tailpane](https://github.com/aviscaerulea/tailpane) | Tray app that runs a server command and streams its output in a lightweight log window |
 | [tally](https://github.com/aviscaerulea/tally) | Detect web meetings by monitoring microphone and camera usage |
 | [UDEV Gothic](https://github.com/yuru7/udev-gothic) | Programming font combining BIZ UD Gothic and JetBrains Mono |
 | [VOICEVOX](https://github.com/VOICEVOX/voicevox) | Open-source Japanese text-to-speech software |
