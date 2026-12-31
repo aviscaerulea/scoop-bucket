@@ -1,13 +1,13 @@
 {
-    "version": "1.0.0",
+    "version": "1.0.1",
     "description": "Resident file search tool for Windows with a hotkey search bar, incremental search and a CLI",
     "homepage": "https://github.com/aviscaerulea/alcedo",
     "license": "MIT",
     "depends": "main/uv",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/aviscaerulea/alcedo/releases/download/v1.0.0/alcedo-1.0.0-x64.zip",
-            "hash": "55c952f89d596384107d54fd22215843adeaf62be30c56a6abb9eebd52cd7eb7"
+            "url": "https://github.com/aviscaerulea/alcedo/releases/download/v1.0.1/alcedo-1.0.1-x64.zip",
+            "hash": "658091ca39d9c3dcb0efd3477127f6ff22adda4b66e577a06fabf6a17b6fed8a"
         }
     },
     "installer": {
