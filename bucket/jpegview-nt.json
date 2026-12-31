@@ -1,12 +1,12 @@
 {
-    "version": "1.3.46.0-20261101.1",
+    "version": "1.3.46.0-20261231.1",
     "description": "Fast and highly configurable image viewer/editor with a minimal GUI",
     "homepage": "https://github.com/aviscaerulea/jpegview-nt",
     "license": "GPL-2.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/aviscaerulea/jpegview-nt/releases/download/v1.3.46.0-20261101.1/JPEGView-nt-1.3.46.0-20261101.1_x64.zip",
-            "hash": "8fff865d57e7fa0c7c170a932979077635130d49e90fff531a5c2c5e0216ef6d"
+            "url": "https://github.com/aviscaerulea/jpegview-nt/releases/download/v1.3.46.0-20261231.1/JPEGView-nt-1.3.46.0-20261231.1_x64.zip",
+            "hash": "77166f57be852f190286f7f4459bf110379e8556b96dea691da654ecb0737433"
         }
     },
     "bin": "JPEGView.exe",
