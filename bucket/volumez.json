@@ -1,0 +1,31 @@
+{
+    "version": "1.0.0",
+    "description": "Lightweight tray volume mixer that remembers per-app volumes and applies a default volume when a device connects",
+    "homepage": "https://github.com/aviscaerulea/volumez",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/aviscaerulea/volumez/releases/download/v1.0.0/volumez-1.0.0-x64.zip",
+            "hash": "215eb6bf4f76f9c1d81addac719749b51119c13dcbb60233400c0745165b8d93"
+        }
+    },
+    "pre_install": "taskkill /f /im volumez.exe 2>$null; $LASTEXITCODE = 0; Wait-Process -Name volumez -Timeout 10 -ErrorAction SilentlyContinue",
+    "post_install": "Start-Process -FilePath \"$dir\\volumez.exe\" -WorkingDirectory $dir",
+    "pre_uninstall": [
+        "taskkill /f /im volumez.exe 2>$null; $LASTEXITCODE = 0; Wait-Process -Name volumez -Timeout 10 -ErrorAction SilentlyContinue",
+        "if ($cmd -eq 'uninstall') { Remove-ItemProperty 'HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Run' -Name volumez -ErrorAction SilentlyContinue }"
+    ],
+    "shortcuts": [
+        ["volumez.exe", "volumez"]
+    ],
+    "checkver": {
+        "github": "https://github.com/aviscaerulea/volumez"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/aviscaerulea/volumez/releases/download/v$version/volumez-$version-x64.zip"
+            }
+        }
+    }
+}

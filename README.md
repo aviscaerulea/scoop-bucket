@@ -29,6 +29,7 @@ Scoop の標準 bucket が扱っていないアプリケーションを配布す
 | [tally](https://github.com/aviscaerulea/tally) | Detect web meetings by monitoring microphone and camera usage |
 | [UDEV Gothic](https://github.com/yuru7/udev-gothic) | Programming font combining BIZ UD Gothic and JetBrains Mono |
 | [VOICEVOX](https://github.com/VOICEVOX/voicevox) | Open-source Japanese text-to-speech software |
+| [volumez](https://github.com/aviscaerulea/volumez) | Lightweight tray volume mixer that remembers per-app volumes and applies a default volume when a device connects |
 | [winfocus](https://github.com/aviscaerulea/winfocus) | Restore and gather all visible windows to the primary monitor on Windows 11 |
 | [winhandles](https://github.com/aviscaerulea/winhandles) | CLI tool to investigate Windows handle consumption by process |
 
